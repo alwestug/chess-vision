@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Proje verisi (makineye ozel kalibrasyon + toplanan sablonlar)
+data/config.json
+data/debug/
+data/templates/*/
+data/templates/*.png
+!data/templates/README.md
+
+# Editör
+.vscode/
+.idea/
+*.swp
+
+# Isletim sistemi
+Thumbs.db
+desktop.ini
+.DS_Store

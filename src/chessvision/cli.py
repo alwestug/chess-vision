@@ -337,7 +337,9 @@ def cmd_snapshot(args: argparse.Namespace) -> int:
 # --------------------------------------------------------------------- #
 def cmd_watch(args: argparse.Namespace) -> int:
     cfg = Config.load()
-    cfg.require_board()
+    if not cfg.ready:
+        print("Tahta kalibre edilmemiş. Önce: python -m chessvision calibrate")
+        return 1
     bank = _bank(cfg)
     if not bank:
         print("Şablon bankası boş. Önce: python -m chessvision collect")

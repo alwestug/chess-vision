@@ -55,6 +55,23 @@ Ortamı doğrula:
 python -m chessvision doctor
 ```
 
+### Tek tıkla çalıştır
+
+`baslat.bat` dosyasına çift tıkla. Menüden seçim yap:
+
+```
+1) Ortam kontrolu        (doctor)
+2) Tahtayi kalibre et    (calibrate)
+3) Tas sablonlari topla  (collect)
+4) Tek kare dene         (snapshot)
+5) Canli izle            (watch)
+6) Testleri calistir     (pytest)
+0) Cikis
+```
+
+Betik Python'u kendisi bulur (`C:\...\anaconda3\python.exe`, yoksa PATH'teki
+`python`), klasörü kendisi seçer.
+
 ---
 
 ## Hızlı başlangıç (4 adım)
